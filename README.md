@@ -7,6 +7,7 @@ This Python program demonstrates custom exception handling using a user-defined 
 It checks whether the entered number is negative and raises a custom error if the condition is met.
 
 ⚙️ Source Code
+
 class NegativeNumberError(Exception):
     pass
 
