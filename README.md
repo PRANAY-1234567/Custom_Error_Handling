@@ -87,3 +87,6 @@ After understanding this program, you will learn:
 How to create custom exceptions
 How to handle errors using try-except
 How to control program flow using exceptions
+
+<img width="735" height="814" alt="image" src="https://github.com/user-attachments/assets/4444d177-64a9-4283-8b45-2d83344db194" />
+
