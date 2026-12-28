@@ -1,18 +1,27 @@
-📘 Python Program: Custom Exception Handling (Negative Number Check)
+# Negative Number Exception Handling in Python
 
-📌 Overview
+## Overview
+This project demonstrates how to create and handle a custom exception in Python. It checks whether the user-entered number is negative and displays an error message if the number is less than zero.
 
-This Python program demonstrates custom exception handling using a user-defined exception.
+## Features
+- Takes an integer input from the user.
+- Defines a custom exception called `NegativeNumberError`.
+- Checks whether the entered number is negative.
+- Raises a custom exception for negative numbers.
+- Handles the exception using a `try-except` block.
+- Displays the entered number if it is zero or positive.
 
-It checks whether the entered number is negative and raises a custom error if the condition is met.
+## Technologies Used
+- **Programming Language:** Python
+- **Concepts:** Custom Exceptions, Exception Handling, Try-Except, Raise Statement
 
-⚙️ Source Code
-
+## Code
+```python
 class NegativeNumberError(Exception):
     pass
 
 try:
-    num = int(input("Enter a number: "))
+    num = int(input("Enter Number: "))
 
     if num < 0:
         raise NegativeNumberError
@@ -21,73 +30,46 @@ try:
 
 except NegativeNumberError:
     print("Negative numbers are not allowed")
-🧠 How It Works
-1️⃣ Create Custom Exception
-class NegativeNumberError(Exception):
-    pass
-Defines a new exception class.
-Inherits from Python’s built-in Exception class.
-Used to handle specific errors (negative numbers here).
-2️⃣ Try Block
-try:
-Code inside try is executed normally.
-If an error occurs, control goes to except.
-3️⃣ Take User Input
-num = int(input("Enter a number: "))
-Takes input from the user.
-Converts it into an integer.
-4️⃣ Check Condition
-if num < 0:
-    raise NegativeNumberError
-If the number is negative:
-raise triggers the custom exception.
-5️⃣ Print Valid Input
-print("You entered:", num)
-Executes only if the number is non-negative.
-6️⃣ Handle Exception
-except NegativeNumberError:
-    print("Negative numbers are not allowed")
-Catches the custom exception.
-Displays an error message.
-▶️ Example Execution
-Case 1: Valid Input
-Enter a number: 10
+```
+
+## How to Run
+
+1. Make sure Python is installed on your system.
+2. Clone this repository:
+   ```bash
+   git clone <your-repository-url>
+   ```
+3. Open the project folder.
+4. Run the Python file:
+   ```bash
+   python main.py
+   ```
+
+## Example Output
+
+**Example 1: Positive Number**
+```text
+Enter Number: 10
 You entered: 10
-Case 2: Negative Input
-Enter a number: -5
+```
+
+**Example 2: Negative Number**
+```text
+Enter Number: -5
 Negative numbers are not allowed
-🔑 Key Concepts Used
-Custom Exceptions
-Exception Handling (try-except)
-Raising Exceptions (raise)
-Conditional Statements
-⏱️ Time Complexity
+```
 
-O(1) — Constant time execution.
+**Example 3: Zero**
+```text
+Enter Number: 0
+You entered: 0
+```
 
-🚀 Improved Version (With Message)
-class NegativeNumberError(Exception):
-    def __init__(self, message="Negative numbers are not allowed"):
-        self.message = message
-        super().__init__(self.message)
+## Learning Outcomes
+- Understanding custom exception creation.
+- Learning how to raise exceptions using `raise`.
+- Handling custom exceptions using `try-except`.
+- Understanding basic input validation in Python.
 
-try:
-    num = int(input("Enter a number: "))
-
-    if num < 0:
-        raise NegativeNumberError()
-
-    print("You entered:", num)
-
-except NegativeNumberError as e:
-    print(e)
-📚 Learning Outcome
-
-After understanding this program, you will learn:
-
-How to create custom exceptions
-How to handle errors using try-except
-How to control program flow using exceptions
-
-<img width="735" height="814" alt="image" src="https://github.com/user-attachments/assets/4444d177-64a9-4283-8b45-2d83344db194" />
-
+## Author
+Pranay Vishwanath Jadhao
