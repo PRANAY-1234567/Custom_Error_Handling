@@ -2,7 +2,7 @@ class NegativeNumberError(Exception):
     pass
 
 try:
-    num = int(input("Enter a number: "))
+    num = int(input("Enter Number: "))
 
     if num < 0:
         raise NegativeNumberError
